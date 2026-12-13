@@ -28,9 +28,9 @@ class ProductController extends Controller
     {
         // PERBAIKAN: Tampung hasil validasi ke dalam variabel $validated
         $validated = $request->validate([
-            'name' => 'required|max:255',
+            'name'        => 'required|max:255',
             'description' => 'nullable',
-            'price' => 'required|numeric|min:0',
+            'price'       => 'required|numeric|min:0',
             'category_id' => 'required|exists:categories,id',
         ]);
 
@@ -63,9 +63,9 @@ class ProductController extends Controller
     public function update(Request $request, string $id)
     {
         $validated = $request->validate([
-            'name' => 'required|max:255',
+            'name'        => 'required|max:255',
             'description' => 'nullable',
-            'price' => 'required|numeric|min:0',
+            'price'       => 'required|numeric|min:0',
             'category_id' => 'required|exists:categories,id',
         ]);
 
